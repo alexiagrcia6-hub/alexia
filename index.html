@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Tu mejor decisión!</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: linear-gradient(135deg, #25d366 40%, #128c7e 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: relative;
+            overflow: hidden;
+        }
+        .container {
+            background: #fff;
+            padding: 2.5rem 2rem;
+            border-radius: 18px;
+            box-shadow: 0 8px 32px rgba(30,40,60,0.13);
+            text-align: center;
+            max-width: 350px;
+            width: 90%;
+            z-index: 1;
+        }
+        h1 {
+            color: #128c7e;
+            margin-bottom: 18px;
+            font-size: 1.7rem;
+        }
+        .btn {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background: #25d366;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            border: none;
+            border-radius: 40px;
+            font-size: 1.1rem;
+            margin-top: 26px;
+            box-shadow: 0 4px 16px rgba(37,211,102,0.21);
+            transition: background 0.27s, transform 0.18s;
+        }
+        .btn:hover {
+            background: #128c7e;
+            transform: scale(1.06);
+        }
+        .emoji {
+            font-size: 3.3rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+        .corner-image {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            width: 90px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.13);
+            z-index: 999;
+        }
+        @media (max-width: 600px) {
+            .corner-image {
+                width: 60px;
+                bottom: 8px;
+                right: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <span class="emoji">🚀</span>
+        <h1>Pincha aquí y será la mejor decisión de tu vida</h1>
+        <a class="btn"
+           href="https://wa.me/34658851343?text=¡Hola!%20Quiero%20saber%20más%20🙂"
+           target="_blank"
+           rel="noopener noreferrer"
+        >
+            Ir a WhatsApp
+        </a>
+    </div>
+    <!-- Imagen en la esquina -->
+    <img class="corner-image" src="img1.gif" alt="Imagen decorativa">
+</body>
+</html>
